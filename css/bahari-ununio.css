@@ -1,0 +1,1657 @@
+
+/* =========================================
+   BAHARI MINI-SUPERMARKET UNUNIO
+   HEADER & HERO DESIGN
+========================================= */
+
+/* GLOBAL */
+
+.bahari-page,
+.bahari-page * {
+    box-sizing: border-box;
+}
+
+.bahari-page {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #18313d;
+}
+
+.bahari-page a {
+    text-decoration: none;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.bahari-page .bahari-header {
+    width: 100%;
+    min-height: 88px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: #ffffff;
+    box-shadow: 0 3px 18px rgba(10, 39, 49, 0.07);
+    position: relative;
+    z-index: 10;
+}
+
+/* BRAND */
+
+.bahari-page .bahari-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+    color: #103b4a;
+}
+
+.bahari-page .bahari-brand-mark {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: #0b5263;
+    color: #ffffff;
+    border-radius: 10px;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.bahari-page .bahari-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.bahari-page .bahari-brand-text strong {
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.bahari-page .bahari-brand-text small {
+    color: #778891;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+}
+
+/* NAVIGATION */
+
+.bahari-page .bahari-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+}
+
+.bahari-page .bahari-nav a {
+    color: #405761;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.bahari-page .bahari-nav a:hover {
+    color: #0b7285;
+}
+
+/* HEADER BUTTON */
+
+.bahari-page .bahari-header-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 19px;
+    background: #0b5263;
+    color: #ffffff;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background 0.25s ease;
+}
+
+.bahari-page .bahari-header-btn:hover {
+    background: #08778a;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.bahari-page .bahari-hero {
+    width: 100%;
+    min-height: 610px;
+    padding: 85px 8%;
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(5, 35, 46, 0.94) 0%,
+            rgba(5, 35, 46, 0.78) 48%,
+            rgba(5, 35, 46, 0.22) 100%
+        ),
+        url("../images/bahari-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.bahari-page .bahari-hero-content {
+    width: 100%;
+    max-width: 680px;
+    text-align: left;
+    margin: 0 auto 0 0;
+}
+
+/* HERO EYEBROW */
+
+.bahari-page .bahari-eyebrow {
+    display: inline-block;
+    margin-bottom: 22px;
+    padding: 9px 14px;
+    color: #f3ce72;
+    background: rgba(255, 255, 255, 0.09);
+    border: 1px solid rgba(243, 206, 114, 0.35);
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* HERO HEADING */
+
+.bahari-page .bahari-hero h1 {
+    margin: 0 0 22px;
+    color: #ffffff;
+    font-size: clamp(40px, 5.2vw, 66px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -1.4px;
+}
+
+.bahari-page .bahari-hero h1 span {
+    display: block;
+    color: #f3ce72;
+}
+
+/* HERO DESCRIPTION */
+
+.bahari-page .bahari-hero-content > p:not(.bahari-hero-tagline) {
+    max-width: 550px;
+    margin: 0 0 28px;
+    color: #e0e9ec;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* HERO BUTTON */
+
+.bahari-page .bahari-primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    padding: 15px 23px;
+    background: #f3ce72;
+    color: #173b46;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 800;
+    transition: background 0.25s ease,
+                transform 0.25s ease;
+}
+
+.bahari-page .bahari-primary-btn:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+}
+
+.bahari-page .bahari-primary-btn span {
+    font-size: 17px;
+}
+
+/* HERO TAGLINE */
+
+.bahari-page .bahari-hero-tagline {
+    margin: 23px 0 0;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+.bahari-page .bahari-hero-tagline span {
+    margin: 0 7px;
+    color: #f3ce72;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .bahari-page .bahari-header {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .bahari-page .bahari-nav {
+        order: 3;
+        width: 100%;
+        padding-top: 15px;
+        border-top: 1px solid #edf0f2;
+        gap: 28px;
+    }
+
+    .bahari-page .bahari-hero {
+        min-height: 560px;
+        padding: 75px 7%;
+    }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .bahari-page .bahari-header {
+        padding: 14px 5%;
+        gap: 15px;
+    }
+
+    .bahari-page .bahari-brand-mark {
+        width: 42px;
+        height: 42px;
+        font-size: 23px;
+    }
+
+    .bahari-page .bahari-brand-text strong {
+        font-size: 18px;
+    }
+
+    .bahari-page .bahari-brand-text small {
+        font-size: 9px;
+    }
+
+    .bahari-page .bahari-header-btn {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    .bahari-page .bahari-nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .bahari-page .bahari-nav a {
+        font-size: 12px;
+    }
+
+    .bahari-page .bahari-hero {
+        min-height: 550px;
+        padding: 75px 7%;
+        background-position: 58% center;
+    }
+
+    .bahari-page .bahari-hero-content {
+        max-width: 100%;
+    }
+
+    .bahari-page .bahari-eyebrow {
+        font-size: 10px;
+        margin-bottom: 18px;
+    }
+
+    .bahari-page .bahari-hero h1 {
+        font-size: 39px;
+        line-height: 1.18;
+    }
+
+    .bahari-page .bahari-hero-content > p:not(.bahari-hero-tagline) {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .bahari-page .bahari-primary-btn {
+        padding: 13px 18px;
+        font-size: 13px;
+    }
+
+    .bahari-page .bahari-hero-tagline {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 380px) {
+
+    .bahari-page .bahari-header {
+        justify-content: center;
+    }
+
+    .bahari-page .bahari-nav {
+        gap: 13px;
+    }
+
+    .bahari-page .bahari-hero h1 {
+        font-size: 34px;
+    }
+}
+
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.bahari-page .bahari-about {
+    width: 100%;
+    padding: 75px 7%;
+    background: #ffffff;
+}
+
+.bahari-page .bahari-about-inner {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 40% 60%;
+    align-items: center;
+    gap: 0;
+}
+
+/* LEFT SIDE */
+
+.bahari-page .bahari-about-left {
+    padding: 12px 40px 12px 22px;
+    border-left: 4px solid #d4af37;
+}
+
+.bahari-page .bahari-section-label {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #0b7285;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.bahari-page .bahari-about-left h2 {
+    max-width: 450px;
+    margin: 0;
+    color: #103b4a;
+    font-size: clamp(30px, 3.2vw, 42px);
+    font-weight: 800;
+    line-height: 1.25;
+}
+
+.bahari-page .bahari-about-left h2 span {
+    color: #bd962e;
+}
+
+/* RIGHT SIDE */
+
+.bahari-page .bahari-about-right {
+    min-width: 0;
+    width: 100%;
+    padding: 5px 0 5px 40px;
+    border-left: 1px solid #e5e9ee;
+}
+
+.bahari-page .bahari-about-right p {
+    width: 100%;
+    max-width: none;
+    margin: 0 0 16px;
+    color: #647681;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.bahari-page .bahari-about-right p:last-child {
+    margin-bottom: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .bahari-page .bahari-about-inner {
+        grid-template-columns: 38% 62%;
+    }
+
+    .bahari-page .bahari-about-left {
+        padding-right: 20px;
+    }
+
+    .bahari-page .bahari-about-right {
+        padding-left: 25px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .bahari-page .bahari-about {
+        padding: 50px 6%;
+    }
+
+    .bahari-page .bahari-about-inner {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .bahari-page .bahari-about-left {
+        padding: 5px 0 5px 18px;
+    }
+
+    .bahari-page .bahari-about-left h2 {
+        font-size: 31px;
+    }
+
+    .bahari-page .bahari-about-right {
+        padding: 22px 0 0;
+        border-left: none;
+        border-top: 1px solid #e5e9ee;
+    }
+
+    .bahari-page .bahari-about-right p {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+}
+
+
+/* =========================================
+   BAHARI - CATEGORIES SECTION
+========================================= */
+
+.bahari-page .bahari-categories {
+    width: 100%;
+    padding: 85px 7%;
+    background: #f5f8fa;
+}
+
+/* SECTION HEADING */
+
+.bahari-page .bahari-section-heading {
+    max-width: 1350px;
+    margin: 0 auto 38px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.bahari-page .bahari-section-heading .bahari-section-label {
+    margin-bottom: 12px;
+    color: #0b7285;
+}
+
+.bahari-page .bahari-section-heading h2 {
+    margin: 0;
+    color: #103b4a;
+    font-size: clamp(28px, 3vw, 38px);
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.bahari-page .bahari-section-heading > p {
+    max-width: 380px;
+    margin: 0;
+    color: #687984;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* CATEGORY GRID */
+
+.bahari-page .bahari-category-grid {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* CATEGORY CARD */
+
+.bahari-page .bahari-category-card {
+    min-width: 0;
+    overflow: hidden;
+
+    background: #ffffff;
+    border: 1px solid #e8edf0;
+    border-radius: 12px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.bahari-page .bahari-category-card:hover {
+    transform: translateY(-6px);
+    border-color: #d4af37;
+    box-shadow: 0 15px 35px rgba(16, 59, 74, 0.10);
+}
+
+/* CATEGORY IMAGE */
+
+.bahari-page .bahari-category-image {
+    width: 100%;
+    height: 205px;
+    overflow: hidden;
+    background: #e9eef0;
+}
+
+.bahari-page .bahari-category-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.5s ease;
+}
+
+.bahari-page .bahari-category-card:hover
+.bahari-category-image img {
+    transform: scale(1.06);
+}
+
+/* CATEGORY CONTENT */
+
+.bahari-page .bahari-category-content {
+    padding: 23px 22px 26px;
+}
+
+.bahari-page .bahari-category-number {
+    display: inline-block;
+    margin-bottom: 10px;
+
+    color: #b18b24;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.bahari-page .bahari-category-content h3 {
+    margin: 0 0 11px;
+    color: #103b4a;
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.35;
+}
+
+.bahari-page .bahari-category-content p {
+    margin: 0;
+    color: #687984;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+
+    .bahari-page .bahari-category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .bahari-page .bahari-category-image {
+        height: 220px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .bahari-page .bahari-categories {
+        padding: 60px 6%;
+    }
+
+    .bahari-page .bahari-section-heading {
+        display: block;
+        margin-bottom: 28px;
+    }
+
+    .bahari-page .bahari-section-heading h2 {
+        font-size: 29px;
+    }
+
+    .bahari-page .bahari-section-heading > p {
+        margin-top: 13px;
+        font-size: 14px;
+    }
+
+    .bahari-page .bahari-category-grid {
+        gap: 14px;
+    }
+
+    .bahari-page .bahari-category-image {
+        height: 165px;
+    }
+
+    .bahari-page .bahari-category-content {
+        padding: 17px 15px 20px;
+    }
+
+    .bahari-page .bahari-category-content h3 {
+        font-size: 16px;
+    }
+
+    .bahari-page .bahari-category-content p {
+        font-size: 13px;
+        line-height: 1.65;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .bahari-page .bahari-category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bahari-page .bahari-category-image {
+        height: 210px;
+    }
+
+}
+
+
+
+/* =========================================
+   BAHARI - PREMIUM BENEFITS CARDS
+========================================= */
+.bahari-page .bahari-benefits {
+    width: 100%;
+    padding: 35px 7% 65px;
+    background: #f4f7f9;
+}
+
+.bahari-page .bahari-benefits-inner {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.bahari-page .bahari-benefits-heading {
+    max-width: 720px;
+    margin: 0 auto 48px;
+    text-align: center;
+}
+
+.bahari-page .bahari-benefits-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #0b7285;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.bahari-page .bahari-benefits-heading h2 {
+    margin: 0 0 15px;
+    color: #103b4a;
+    font-size: clamp(29px, 3.4vw, 42px);
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.bahari-page .bahari-benefits-heading h2 span {
+    color: #b18b24;
+}
+
+.bahari-page .bahari-benefits-heading p {
+    max-width: 590px;
+    margin: 0 auto;
+    color: #71808a;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* CARDS GRID */
+
+.bahari-page .bahari-benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 20px;
+}
+
+/* INDIVIDUAL CARD */
+
+.bahari-page .bahari-benefit-card {
+    position: relative;
+    min-width: 0;
+    min-height: 270px;
+    padding: 27px 23px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    background: #ffffff;
+    border: 1px solid #e7edf0;
+    border-radius: 12px;
+
+    box-shadow: 0 5px 18px rgba(16, 59, 74, 0.035);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* CARD TOP */
+
+.bahari-page .bahari-benefit-top {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.bahari-page .bahari-benefit-number {
+    color: #b8c3c9;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* ICON CONTAINER */
+
+.bahari-page .bahari-benefit-icon {
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+
+    color: #0b7285;
+    background: #edf6f7;
+
+    border: 1px solid #dcecee;
+    border-radius: 12px;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.bahari-page .bahari-benefit-icon svg {
+    width: 27px;
+    height: 27px;
+}
+
+/* CARD TEXT */
+
+.bahari-page .bahari-benefit-card h3 {
+    margin: 0 0 12px;
+    color: #103b4a;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.45;
+}
+
+.bahari-page .bahari-benefit-card p {
+    margin: 0;
+    color: #74828b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* CARD HOVER */
+
+.bahari-page .bahari-benefit-card:hover {
+    transform: translateY(-7px);
+    border-color: #d4af37;
+    box-shadow: 0 16px 35px rgba(16, 59, 74, 0.10);
+}
+
+.bahari-page .bahari-benefit-card:hover .bahari-benefit-icon {
+    background: #103b4a;
+    border-color: #103b4a;
+    color: #f3ce72;
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+    .bahari-page .bahari-benefits {
+        padding: 75px 6%;
+    }
+
+    .bahari-page .bahari-benefit-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .bahari-page .bahari-benefit-card {
+        min-height: 245px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .bahari-page .bahari-benefits {
+        padding: 58px 6%;
+    }
+
+    .bahari-page .bahari-benefits-heading {
+        margin-bottom: 32px;
+        text-align: left;
+    }
+
+    .bahari-page .bahari-benefits-heading h2 {
+        font-size: 30px;
+    }
+
+    .bahari-page .bahari-benefits-heading p {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    .bahari-page .bahari-benefit-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .bahari-page .bahari-benefit-card {
+        min-height: 0;
+        padding: 23px 21px;
+    }
+
+    .bahari-page .bahari-benefit-top {
+        margin-bottom: 18px;
+    }
+
+    .bahari-page .bahari-benefit-card h3 {
+        font-size: 18px;
+    }
+}
+
+
+
+/* =========================================
+   BAHARI - PROFESSIONAL FOOTER
+========================================= */
+
+.bahari-page .bahari-footer {
+    width: 100%;
+    padding: 65px 7% 0;
+    background: #0b2d3a;
+    color: #ffffff;
+}
+
+.bahari-page .bahari-footer-inner {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+/* FOOTER MAIN LAYOUT */
+
+.bahari-page .bahari-footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 0.85fr 1fr;
+    gap: 65px;
+    padding-bottom: 45px;
+}
+
+/* BRAND */
+
+.bahari-page .bahari-footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.bahari-page .bahari-footer-mark {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    background: #f3ce72;
+    color: #103b4a;
+
+    border-radius: 9px;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.bahari-page .bahari-footer-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.bahari-page .bahari-footer-brand-text strong {
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.bahari-page .bahari-footer-brand-text small {
+    color: #bdcbd0;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* BRAND DESCRIPTION */
+
+.bahari-page .bahari-footer-about p {
+    max-width: 350px;
+    margin: 20px 0 0;
+    color: #c2d0d5;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+/* FOOTER HEADINGS */
+
+.bahari-page .bahari-footer-main h3 {
+    margin: 5px 0 22px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+/* QUICK LINKS */
+
+.bahari-page .bahari-footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.bahari-page .bahari-footer-links a {
+    margin-bottom: 14px;
+    color: #bdcbd0;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.bahari-page .bahari-footer-links a:hover {
+    color: #f3ce72;
+}
+
+/* LOCATION */
+
+.bahari-page .bahari-footer-location p {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    margin: 0 0 18px;
+    color: #bdcbd0;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.bahari-page .bahari-footer-location-icon {
+    color: #f3ce72;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.bahari-page .bahari-footer-map,
+.bahari-page .bahari-footer-main-site {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 15px;
+    color: #f3ce72;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.bahari-page .bahari-footer-map:hover,
+.bahari-page .bahari-footer-main-site:hover {
+    color: #ffffff;
+}
+
+/* FOOTER BOTTOM */
+
+.bahari-page .bahari-footer-bottom {
+    min-height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    border-top: 1px solid rgba(255,255,255,0.13);
+}
+
+.bahari-page .bahari-footer-bottom p {
+    margin: 0;
+    color: #aebfc6;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.bahari-page .bahari-footer-bottom a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #f3ce72;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.bahari-page .bahari-footer-bottom a:hover {
+    color: #ffffff;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .bahari-page .bahari-footer {
+        padding: 55px 6% 0;
+    }
+
+    .bahari-page .bahari-footer-main {
+        grid-template-columns: 1.2fr 1fr;
+        gap: 40px;
+    }
+
+    .bahari-page .bahari-footer-about {
+        grid-column: 1 / -1;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .bahari-page .bahari-footer {
+        padding: 45px 6% 0;
+    }
+
+    .bahari-page .bahari-footer-main {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        padding-bottom: 32px;
+    }
+
+    .bahari-page .bahari-footer-about {
+        grid-column: auto;
+    }
+
+    .bahari-page .bahari-footer-main h3 {
+        margin-bottom: 17px;
+    }
+
+    .bahari-page .bahari-footer-bottom {
+        min-height: 90px;
+        padding: 18px 0;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+}
+
+
+/* ONLINE SHOP CALL TO ACTION */
+
+.bahari-page .bahari-shop-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 1350px;
+    margin: 35px auto 0;
+    padding: 24px 28px;
+    background: #ffffff;
+    border: 1px solid #e5e9ee;
+    border-radius: 10px;
+}
+
+.bahari-page .bahari-shop-cta p {
+    margin: 0;
+    color: #103b4a;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.bahari-page .bahari-shop-cta a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 13px 20px;
+    background: #0b5263;
+    color: #ffffff;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.bahari-page .bahari-shop-cta a:hover {
+    background: #bd962e;
+    color: #103b4a;
+}
+
+@media (max-width: 600px) {
+    .bahari-page .bahari-shop-cta {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .bahari-page .bahari-shop-cta a {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+
+/* =========================================
+   BAHARI FOOTER - PROFESSIONAL DESIGN
+========================================= */
+
+.bahari-page .bahari-footer {
+    width: 100%;
+    padding: 40px 7% 20px;
+    background: #0b2034;
+    color: #ffffff;
+}
+
+/* =========================================
+   FOOTER TOP
+========================================= */
+
+.bahari-page .bahari-footer-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    padding-bottom: 28px;
+}
+
+/* KIWAKE BRAND */
+
+.bahari-page .bahari-footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* BRAND MARK */
+
+.bahari-page .bahari-footer-brand-mark {
+    width: 43px;
+    height: 43px;
+
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    background: #d4af37;
+    color: #103b4a;
+
+    border-radius: 7px;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+/* BRAND TEXT */
+
+.bahari-page .bahari-footer-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.bahari-page .bahari-footer-brand-text strong {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.bahari-page .bahari-footer-brand-text small {
+    color: #c1ccd6;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* BUSINESS NAME */
+
+.bahari-page .bahari-footer-top p {
+    margin: 0;
+    color: #d0d9e1;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ONLINE SHOP LINK */
+
+.bahari-page .bahari-footer-shop-link {
+    color: #d4af37;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+}
+
+.bahari-page .bahari-footer-shop-link:hover {
+    color: #ffffff;
+}
+
+
+/* =========================================
+   FOOTER CONTACT LINKS
+========================================= */
+
+.bahari-page .bahari-footer-contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding: 18px 0;
+
+    border-top: 1px solid rgba(255,255,255,0.12);
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+/* CONTACT BUTTONS */
+
+.bahari-page .bahari-footer-contact a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 8px 13px;
+
+    color: #dce3eb;
+    background: transparent;
+
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 6px;
+
+    font-size: 13px;
+    text-decoration: none;
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        border-color 0.25s ease;
+}
+
+/* GENERAL HOVER */
+
+.bahari-page .bahari-footer-contact a:hover {
+    color: #d4af37;
+    border-color: #d4af37;
+}
+
+/* WHATSAPP BUTTON */
+
+.bahari-page .bahari-footer-contact a.bahari-whatsapp {
+    background: #168b53;
+    border-color: #168b53;
+    color: #ffffff;
+}
+
+.bahari-page .bahari-footer-contact a.bahari-whatsapp:hover {
+    background: #117443;
+    border-color: #117443;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   FOOTER BOTTOM
+========================================= */
+
+.bahari-page .bahari-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding-top: 20px;
+}
+
+/* COPYRIGHT */
+
+.bahari-page .bahari-footer-bottom span {
+    color: #aebbc7;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* BACK TO MAIN WEBSITE */
+
+.bahari-page .bahari-footer-bottom a {
+    color: #aebbc7;
+    font-size: 13px;
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+}
+
+.bahari-page .bahari-footer-bottom a:hover {
+    color: #d4af37;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .bahari-page .bahari-footer {
+        padding: 38px 6% 20px;
+    }
+
+    .bahari-page .bahari-footer-top {
+        gap: 18px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .bahari-page .bahari-footer {
+        padding: 35px 6% 18px;
+    }
+
+    .bahari-page .bahari-footer-top {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+        padding-bottom: 22px;
+    }
+
+    .bahari-page .bahari-footer-top p {
+        font-size: 14px;
+    }
+
+    .bahari-page .bahari-footer-contact {
+        justify-content: flex-start;
+        gap: 9px;
+        padding: 16px 0;
+    }
+
+    .bahari-page .bahari-footer-contact a {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    .bahari-page .bahari-footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 17px;
+    }
+
+    .bahari-page .bahari-footer-bottom span {
+        font-size: 12px;
+    }
+
+    .bahari-page .bahari-footer-bottom a {
+        font-size: 12px;
+    }
+
+}
+
+
+
+/* =====================================
+   BAHARI MINI-SUPERMARKET STAFF
+====================================== */
+
+.bahari-team-section {
+    position: relative;
+    margin: 25px 18px 0;
+    padding: 45px 20px 50px;
+
+    background: #e7f2eb;
+    border: 1px solid #d5e8dc;
+    border-radius: 35px;
+
+    overflow: hidden;
+}
+
+.bahari-team-container {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+
+/* HEADING */
+
+.bahari-team-heading {
+    max-width: 700px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.bahari-team-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    padding: 7px 17px;
+
+    color: #08794d;
+    background: #ffffff;
+    border: 1px solid #c8e8d5;
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.bahari-team-heading h2 {
+    margin: 0 0 12px;
+    color: #153f30;
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 800;
+    line-height: 1.3;
+}
+
+.bahari-team-heading p {
+    margin: 0;
+    color: #687970;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* TEAM GRID */
+
+.bahari-team-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+
+/* TEAM CARD */
+
+.bahari-team-card {
+    position: relative;
+    padding: 27px 16px 24px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    background: #ffffff;
+    border: 1px solid #e4eee7;
+    border-radius: 22px;
+
+    box-shadow: 0 8px 25px rgba(20, 70, 48, 0.06);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.bahari-team-card:hover {
+    transform: translateY(-6px);
+    border-color: #a9d9bd;
+    box-shadow: 0 15px 35px rgba(20, 70, 48, 0.12);
+}
+
+
+/* STAFF PHOTOS */
+
+.bahari-team-photo {
+    width: 150px;
+    height: 150px;
+    flex-shrink: 0;
+    padding: 5px;
+    margin-bottom: 18px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #08794d,
+        #5bc58d,
+        #c4e9d2
+    );
+
+    box-shadow: 0 7px 20px rgba(8, 121, 77, 0.13);
+}
+
+.bahari-team-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+}
+
+
+/* STAFF DETAILS */
+
+.bahari-team-info h3 {
+    margin: 0 0 10px;
+    color: #153f30;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.bahari-team-info span {
+    display: inline-block;
+    padding: 7px 13px;
+
+    color: #08794d;
+    background: #eaf6ee;
+    border-radius: 20px;
+
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    .bahari-team-section {
+        margin: 18px 10px 0;
+        padding: 35px 13px 40px;
+        border-radius: 26px;
+    }
+
+    .bahari-team-heading {
+        margin-bottom: 25px;
+    }
+
+    .bahari-team-heading h2 {
+        font-size: 25px;
+    }
+
+    .bahari-team-heading p {
+        font-size: 13px;
+    }
+
+    .bahari-team-grid {
+        gap: 13px;
+    }
+
+    .bahari-team-card {
+        padding: 19px 9px;
+        border-radius: 17px;
+    }
+
+    .bahari-team-photo {
+        width: 115px;
+        height: 115px;
+        margin-bottom: 14px;
+    }
+
+    .bahari-team-info h3 {
+        font-size: 16px;
+    }
+
+    .bahari-team-info span {
+        padding: 6px 9px;
+        font-size: 11px;
+    }
+
+}

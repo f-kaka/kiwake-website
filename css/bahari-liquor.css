@@ -1,0 +1,1637 @@
+
+/* =========================================
+   BAHARI LIQUOR STORE
+   HEADER & HERO
+========================================= */
+
+/* GLOBAL */
+
+.liquor-page,
+.liquor-page * {
+    box-sizing: border-box;
+}
+
+.liquor-page {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #26343d;
+}
+
+.liquor-page a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.liquor-page .liquor-header {
+    width: 100%;
+    min-height: 88px;
+    padding: 15px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    background: #ffffff;
+    box-shadow: 0 3px 18px rgba(10, 25, 35, 0.07);
+
+    position: relative;
+    z-index: 10;
+}
+
+/* BRAND */
+
+.liquor-page .liquor-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+    color: #172b3c;
+}
+
+.liquor-page .liquor-brand-mark {
+    width: 48px;
+    height: 48px;
+
+    display: grid;
+    place-items: center;
+
+    background: #172b3c;
+    color: #e4bc69;
+
+    border-radius: 7px;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.liquor-page .liquor-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.liquor-page .liquor-brand-text strong {
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.liquor-page .liquor-brand-text small {
+    color: #8b9298;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+}
+
+/* NAVIGATION */
+
+.liquor-page .liquor-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.liquor-page .liquor-nav a {
+    color: #45515c;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.liquor-page .liquor-nav a:hover {
+    color: #a77c2f;
+}
+
+/* HEADER BUTTON */
+
+.liquor-page .liquor-header-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 12px 19px;
+
+    background: #172b3c;
+    color: #ffffff;
+
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+
+    transition: 0.25s ease;
+}
+
+.liquor-page .liquor-header-btn:hover {
+    background: #bd963f;
+    color: #172b3c;
+}
+
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.liquor-page .liquor-hero {
+    width: 100%;
+    min-height: 620px;
+    padding: 85px 8%;
+
+    display: flex;
+    align-items: center;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(13, 27, 39, 0.95) 0%,
+            rgba(13, 27, 39, 0.82) 47%,
+            rgba(13, 27, 39, 0.25) 100%
+        ),
+        url("../images/liquor-hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* HERO CONTENT */
+
+.liquor-page .liquor-hero-content {
+    width: 100%;
+    max-width: 690px;
+    margin: 0 auto 0 0;
+    text-align: left;
+}
+
+/* EYEBROW */
+
+.liquor-page .liquor-eyebrow {
+    display: inline-block;
+    margin-bottom: 22px;
+    padding: 9px 14px;
+
+    color: #e4bc69;
+    background: rgba(255,255,255,0.08);
+
+    border: 1px solid rgba(228,188,105,0.4);
+    border-radius: 4px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* HEADING */
+
+.liquor-page .liquor-hero h1 {
+    margin: 0 0 23px;
+
+    color: #ffffff;
+    font-size: clamp(42px, 5.3vw, 68px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -1.4px;
+}
+
+.liquor-page .liquor-hero h1 span {
+    display: block;
+    color: #e4bc69;
+}
+
+/* DESCRIPTION */
+
+.liquor-page .liquor-hero-content > p:not(.liquor-hero-note) {
+    max-width: 550px;
+    margin: 0 0 29px;
+
+    color: #e0e4e8;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* HERO BUTTON */
+
+.liquor-page .liquor-primary-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 15px 22px;
+
+    background: #e4bc69;
+    color: #172b3c;
+
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 800;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.liquor-page .liquor-primary-btn:hover {
+    background: #ffffff;
+    transform: translateY(-2px);
+}
+
+.liquor-page .liquor-primary-btn span {
+    font-size: 17px;
+}
+
+/* RESPONSIBLE CONSUMPTION NOTE */
+
+.liquor-page .liquor-hero-note {
+    max-width: 520px;
+    margin: 22px 0 0;
+
+    color: #d6d9dc;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .liquor-page .liquor-header {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .liquor-page .liquor-nav {
+        order: 3;
+        width: 100%;
+        padding-top: 15px;
+        border-top: 1px solid #edf0f2;
+        gap: 27px;
+    }
+
+    .liquor-page .liquor-hero {
+        min-height: 560px;
+        padding: 75px 7%;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .liquor-page .liquor-header {
+        padding: 14px 5%;
+        gap: 15px;
+    }
+
+    .liquor-page .liquor-brand-mark {
+        width: 42px;
+        height: 42px;
+        font-size: 23px;
+    }
+
+    .liquor-page .liquor-brand-text strong {
+        font-size: 18px;
+    }
+
+    .liquor-page .liquor-brand-text small {
+        font-size: 9px;
+    }
+
+    .liquor-page .liquor-header-btn {
+        padding: 10px 12px;
+        font-size: 11px;
+    }
+
+    .liquor-page .liquor-nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .liquor-page .liquor-nav a {
+        font-size: 12px;
+    }
+
+    .liquor-page .liquor-hero {
+        min-height: 550px;
+        padding: 70px 7%;
+
+        background-position: 60% center;
+    }
+
+    .liquor-page .liquor-hero-content {
+        max-width: 100%;
+    }
+
+    .liquor-page .liquor-eyebrow {
+        margin-bottom: 18px;
+        font-size: 10px;
+    }
+
+    .liquor-page .liquor-hero h1 {
+        font-size: 40px;
+        line-height: 1.17;
+    }
+
+    .liquor-page .liquor-hero-content > p:not(.liquor-hero-note) {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .liquor-page .liquor-primary-btn {
+        padding: 13px 17px;
+        font-size: 13px;
+    }
+
+    .liquor-page .liquor-hero-note {
+        font-size: 11px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .liquor-page .liquor-header {
+        justify-content: center;
+    }
+
+    .liquor-page .liquor-nav {
+        gap: 12px;
+    }
+
+    .liquor-page .liquor-hero h1 {
+        font-size: 34px;
+    }
+
+}
+
+
+
+/* =========================================
+   BAHARI LIQUOR - CATEGORIES
+========================================= */
+
+.liquor-page .liquor-categories {
+    width: 100%;
+    padding: 85px 7%;
+    background: #f5f6f7;
+}
+
+/* SECTION HEADING */
+
+.liquor-page .liquor-section-heading {
+    max-width: 1350px;
+    margin: 0 auto 38px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+}
+
+.liquor-page .liquor-section-label {
+    display: inline-block;
+    margin-bottom: 13px;
+    color: #a77c2f;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.liquor-page .liquor-section-heading h2 {
+    margin: 0;
+    color: #172b3c;
+    font-size: clamp(28px, 3.2vw, 40px);
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.liquor-page .liquor-section-heading > p {
+    max-width: 370px;
+    margin: 0;
+    color: #707982;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* CATEGORY GRID */
+
+.liquor-page .liquor-category-grid {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* CATEGORY CARD */
+
+.liquor-page .liquor-category-card {
+    min-width: 0;
+    overflow: hidden;
+    background: #ffffff;
+
+    border: 1px solid #e8e9eb;
+    border-radius: 10px;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.liquor-page .liquor-category-card:hover {
+    transform: translateY(-6px);
+    border-color: #c4a15a;
+    box-shadow: 0 14px 32px rgba(23, 43, 60, 0.09);
+}
+
+/* CATEGORY VISUAL */
+
+.liquor-page .liquor-category-visual {
+    position: relative;
+    height: 190px;
+
+    display: grid;
+    place-items: center;
+
+    color: #e4bc69;
+    overflow: hidden;
+}
+
+.liquor-page .liquor-beer-visual {
+    background: linear-gradient(135deg, #233a49, #40515c);
+}
+
+.liquor-page .liquor-wine-visual {
+    background: linear-gradient(135deg, #352b3b, #624454);
+}
+
+.liquor-page .liquor-spirits-visual {
+    background: linear-gradient(135deg, #242d35, #53606a);
+}
+
+.liquor-page .liquor-other-visual {
+    background: linear-gradient(135deg, #343d42, #77736a);
+}
+
+.liquor-page .liquor-category-visual::after {
+    content: "";
+    position: absolute;
+    width: 145px;
+    height: 145px;
+    border: 1px solid rgba(228,188,105,0.18);
+    border-radius: 50%;
+}
+
+.liquor-page .liquor-category-visual svg {
+    position: relative;
+    z-index: 1;
+    width: 88px;
+    height: 88px;
+}
+
+/* CATEGORY NUMBER */
+
+.liquor-page .liquor-category-index {
+    position: absolute;
+    top: 16px;
+    right: 17px;
+    z-index: 2;
+
+    color: rgba(255,255,255,0.65);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+/* CARD CONTENT */
+
+.liquor-page .liquor-category-content {
+    padding: 22px 21px 25px;
+}
+
+.liquor-page .liquor-category-tag {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #a77c2f;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+}
+
+.liquor-page .liquor-category-content h3 {
+    margin: 0 0 10px;
+    color: #172b3c;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.liquor-page .liquor-category-content p {
+    margin: 0;
+    color: #727b83;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+/* =========================================
+   ONLINE SHOP CTA
+========================================= */
+
+.liquor-page .liquor-shop-cta {
+    width: 100%;
+    max-width: 1350px;
+    margin: 35px auto 0;
+    padding: 25px 28px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+
+    background: #ffffff;
+    border: 1px solid #e5e7e9;
+    border-radius: 9px;
+}
+
+.liquor-page .liquor-shop-cta h3 {
+    margin: 0 0 7px;
+    color: #172b3c;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.liquor-page .liquor-shop-cta p {
+    margin: 0;
+    color: #727b83;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.liquor-page .liquor-shop-cta a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-shrink: 0;
+
+    padding: 13px 19px;
+    background: #172b3c;
+    color: #ffffff;
+
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: background 0.25s ease;
+}
+
+.liquor-page .liquor-shop-cta a:hover {
+    background: #bd963f;
+    color: #172b3c;
+}
+
+/* RESPONSIBILITY NOTE */
+
+.liquor-page .liquor-responsibility-note {
+    max-width: 1350px;
+    margin: 22px auto 0;
+    color: #747c84;
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .liquor-page .liquor-category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px;
+    }
+
+    .liquor-page .liquor-category-visual {
+        height: 210px;
+    }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .liquor-page .liquor-categories {
+        padding: 58px 6%;
+    }
+
+    .liquor-page .liquor-section-heading {
+        display: block;
+        margin-bottom: 28px;
+    }
+
+    .liquor-page .liquor-section-heading h2 {
+        font-size: 29px;
+    }
+
+    .liquor-page .liquor-section-heading > p {
+        margin-top: 12px;
+        font-size: 14px;
+    }
+
+    .liquor-page .liquor-category-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .liquor-page .liquor-category-visual {
+        height: 150px;
+    }
+
+    .liquor-page .liquor-category-visual svg {
+        width: 70px;
+        height: 70px;
+    }
+
+    .liquor-page .liquor-category-content {
+        padding: 17px 14px 20px;
+    }
+
+    .liquor-page .liquor-category-content h3 {
+        font-size: 16px;
+    }
+
+    .liquor-page .liquor-category-content p {
+        font-size: 12px;
+        line-height: 1.65;
+    }
+
+    .liquor-page .liquor-shop-cta {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .liquor-page .liquor-shop-cta a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .liquor-page .liquor-responsibility-note {
+        text-align: left;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .liquor-page .liquor-category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .liquor-page .liquor-category-visual {
+        height: 190px;
+    }
+
+}
+
+
+/* =========================================
+   BAHARI LIQUOR - REAL CATEGORY PHOTOS
+========================================= */
+
+.liquor-page .liquor-category-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background: #e9ecef;
+}
+
+.liquor-page .liquor-category-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.5s ease;
+}
+
+.liquor-page .liquor-category-card:hover
+.liquor-category-image img {
+    transform: scale(1.06);
+}
+
+/* IMAGE NUMBER */
+
+.liquor-page .liquor-category-image .liquor-category-index {
+    position: absolute;
+    top: 14px;
+    right: 15px;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+
+    background: rgba(23, 43, 60, 0.85);
+    color: #e4bc69;
+
+    border: 1px solid rgba(228, 188, 105, 0.4);
+    border-radius: 50%;
+
+    font-size: 11px;
+    font-weight: 800;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .liquor-page .liquor-category-image {
+        height: 210px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .liquor-page .liquor-category-image {
+        height: 160px;
+    }
+}
+
+@media (max-width: 380px) {
+    .liquor-page .liquor-category-image {
+        height: 190px;
+    }
+}
+
+
+/* =========================================
+   BAHARI LIQUOR - ABOUT SECTION
+========================================= */
+
+.liquor-page .liquor-about {
+    width: 100%;
+    padding: 70px 7%;
+    background: #ffffff;
+}
+
+/* MAIN CONTAINER */
+
+.liquor-page .liquor-about-inner {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.3fr);
+    align-items: center;
+    gap: 0;
+}
+
+/* LEFT SIDE */
+
+.liquor-page .liquor-about-left {
+    min-width: 0;
+    padding: 12px 40px 12px 22px;
+    border-left: 4px solid #bd963f;
+}
+
+.liquor-page .liquor-about-left .liquor-section-label {
+    display: inline-block;
+    margin-bottom: 15px;
+
+    color: #a77c2f;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.liquor-page .liquor-about-left h2 {
+    max-width: 450px;
+    margin: 0;
+
+    color: #172b3c;
+    font-size: clamp(30px, 3.3vw, 43px);
+    font-weight: 800;
+    line-height: 1.23;
+}
+
+.liquor-page .liquor-about-left h2 span {
+    display: inline;
+    color: #bd963f;
+}
+
+/* RIGHT SIDE */
+
+.liquor-page .liquor-about-right {
+    width: 100%;
+    min-width: 0;
+    padding: 5px 0 5px 40px;
+    border-left: 1px solid #e6e8ea;
+}
+
+.liquor-page .liquor-about-right p {
+    width: 100%;
+    max-width: none;
+    margin: 0 0 15px;
+
+    color: #68747e;
+    font-size: 15px;
+    line-height: 1.85;
+}
+
+/* ONLINE SHOP BUTTON */
+
+.liquor-page .liquor-about-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    margin-top: 7px;
+    padding: 12px 19px;
+
+    background: #172b3c;
+    color: #ffffff;
+
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.liquor-page .liquor-about-link:hover {
+    background: #bd963f;
+    color: #172b3c;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIBLE SERVICE NOTE */
+
+.liquor-page .liquor-about-note {
+    margin-top: 17px;
+    color: #858c92;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .liquor-page .liquor-about {
+        padding: 60px 6%;
+    }
+
+    .liquor-page .liquor-about-inner {
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    }
+
+    .liquor-page .liquor-about-left {
+        padding-right: 22px;
+    }
+
+    .liquor-page .liquor-about-right {
+        padding-left: 25px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .liquor-page .liquor-about {
+        padding: 48px 6%;
+    }
+
+    .liquor-page .liquor-about-inner {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .liquor-page .liquor-about-left {
+        padding: 5px 0 5px 18px;
+    }
+
+    .liquor-page .liquor-about-left h2 {
+        font-size: 31px;
+    }
+
+    .liquor-page .liquor-about-right {
+        padding: 22px 0 0;
+        border-left: none;
+        border-top: 1px solid #e6e8ea;
+    }
+
+    .liquor-page .liquor-about-right p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .liquor-page .liquor-about-link {
+        padding: 12px 17px;
+    }
+
+}
+
+
+
+/* =========================================
+   BAHARI LIQUOR - BENEFITS SECTION
+========================================= */
+
+.liquor-page .liquor-benefits {
+    width: 100%;
+    padding: 35px 7%;
+    background: #f4f6f7;
+}
+
+.liquor-page .liquor-benefits-inner {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.liquor-page .liquor-benefits-heading {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.liquor-page .liquor-benefits-heading .liquor-section-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #a77c2f;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.liquor-page .liquor-benefits-heading h2 {
+    margin: 0 0 15px;
+    color: #172b3c;
+    font-size: clamp(30px, 3.5vw, 43px);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.liquor-page .liquor-benefits-heading h2 span {
+    color: #a77c2f;
+}
+
+.liquor-page .liquor-benefits-heading p {
+    max-width: 570px;
+    margin: 0 auto;
+    color: #707982;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   BENEFIT GRID
+========================================= */
+
+.liquor-page .liquor-benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 19px;
+}
+
+/* =========================================
+   BENEFIT CARDS
+========================================= */
+
+.liquor-page .liquor-benefit-card {
+    min-width: 0;
+    min-height: 270px;
+    padding: 26px 22px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    background: #ffffff;
+    border: 1px solid #e7e9eb;
+    border-radius: 11px;
+
+    box-shadow: 0 5px 18px rgba(23, 43, 60, 0.035);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+/* CARD TOP */
+
+.liquor-page .liquor-benefit-top {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.liquor-page .liquor-benefit-top > span {
+    color: #b6bfc5;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* ICON */
+
+.liquor-page .liquor-benefit-icon {
+    width: 54px;
+    height: 54px;
+
+    display: grid;
+    place-items: center;
+
+    background: #f7f1e5;
+    color: #a77c2f;
+
+    border: 1px solid #eee2c7;
+    border-radius: 11px;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.liquor-page .liquor-benefit-icon svg {
+    width: 26px;
+    height: 26px;
+}
+
+/* CARD TEXT */
+
+.liquor-page .liquor-benefit-card h3 {
+    margin: 0 0 12px;
+    color: #172b3c;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.45;
+}
+
+.liquor-page .liquor-benefit-card p {
+    margin: 0;
+    color: #737d85;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* HOVER EFFECT */
+
+.liquor-page .liquor-benefit-card:hover {
+    transform: translateY(-6px);
+    border-color: #c4a15a;
+    box-shadow: 0 15px 32px rgba(23, 43, 60, 0.09);
+}
+
+.liquor-page .liquor-benefit-card:hover
+.liquor-benefit-icon {
+    background: #172b3c;
+    border-color: #172b3c;
+    color: #e4bc69;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .liquor-page .liquor-benefits {
+        padding: 70px 6%;
+    }
+
+    .liquor-page .liquor-benefit-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px;
+    }
+
+    .liquor-page .liquor-benefit-card {
+        min-height: 245px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .liquor-page .liquor-benefits {
+        padding: 58px 6%;
+    }
+
+    .liquor-page .liquor-benefits-heading {
+        margin-bottom: 30px;
+        text-align: left;
+    }
+
+    .liquor-page .liquor-benefits-heading h2 {
+        font-size: 30px;
+    }
+
+    .liquor-page .liquor-benefits-heading p {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    .liquor-page .liquor-benefit-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .liquor-page .liquor-benefit-card {
+        min-height: 0;
+        padding: 23px 21px;
+    }
+
+    .liquor-page .liquor-benefit-top {
+        margin-bottom: 18px;
+    }
+
+    .liquor-page .liquor-benefit-card h3 {
+        font-size: 18px;
+    }
+
+}
+
+
+/* =========================================
+   BAHARI LIQUOR STORE - FOOTER
+========================================= */
+
+.liquor-page .liquor-footer {
+    width: 100%;
+    padding: 40px 7% 20px;
+    background: #0b2034;
+    color: #ffffff;
+}
+
+.liquor-page .liquor-footer-inner {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   FOOTER TOP
+========================================= */
+
+.liquor-page .liquor-footer-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    padding-bottom: 28px;
+}
+
+/* KIWAKE BRAND */
+
+.liquor-page .liquor-footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* BRAND MARK */
+
+.liquor-page .liquor-footer-brand-mark {
+    width: 43px;
+    height: 43px;
+
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+
+    background: #d4af37;
+    color: #172b3c;
+
+    border-radius: 7px;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+/* BRAND TEXT */
+
+.liquor-page .liquor-footer-brand-text {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.liquor-page .liquor-footer-brand-text strong {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.liquor-page .liquor-footer-brand-text small {
+    color: #c1ccd6;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* BUSINESS NAME */
+
+.liquor-page .liquor-footer-top p {
+    margin: 0;
+    color: #d0d9e1;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* ONLINE SHOP LINK */
+
+.liquor-page .liquor-footer-shop-link {
+    color: #d4af37;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+}
+
+.liquor-page .liquor-footer-shop-link:hover {
+    color: #ffffff;
+}
+
+
+/* =========================================
+   FOOTER CONTACT LINKS
+========================================= */
+
+.liquor-page .liquor-footer-contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding: 18px 0;
+
+    border-top: 1px solid rgba(255,255,255,0.12);
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+/* CONTACT BUTTONS */
+
+.liquor-page .liquor-footer-contact a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    padding: 8px 13px;
+
+    color: #dce3eb;
+    background: transparent;
+
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        border-color 0.25s ease;
+}
+
+/* GENERAL HOVER */
+
+.liquor-page .liquor-footer-contact a:hover {
+    color: #d4af37;
+    border-color: #d4af37;
+}
+
+/* WHATSAPP BUTTON */
+
+.liquor-page .liquor-footer-contact a.liquor-footer-whatsapp {
+    background: #168b53;
+    border-color: #168b53;
+    color: #ffffff;
+}
+
+.liquor-page .liquor-footer-contact a.liquor-footer-whatsapp:hover {
+    background: #117443;
+    border-color: #117443;
+    color: #ffffff;
+}
+
+
+/* =========================================
+   FOOTER BOTTOM
+========================================= */
+
+.liquor-page .liquor-footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding-top: 20px;
+}
+
+/* COPYRIGHT */
+
+.liquor-page .liquor-footer-bottom span {
+    color: #aebbc7;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* BACK TO MAIN WEBSITE */
+
+.liquor-page .liquor-footer-bottom a {
+    color: #aebbc7;
+    font-size: 13px;
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+}
+
+.liquor-page .liquor-footer-bottom a:hover {
+    color: #d4af37;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.liquor-page .liquor-footer a:focus-visible {
+    outline: 2px solid #d4af37;
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .liquor-page .liquor-footer {
+        padding: 38px 6% 20px;
+    }
+
+    .liquor-page .liquor-footer-top {
+        gap: 18px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .liquor-page .liquor-footer {
+        padding: 35px 6% 18px;
+    }
+
+    .liquor-page .liquor-footer-top {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+        padding-bottom: 22px;
+    }
+
+    .liquor-page .liquor-footer-top p {
+        font-size: 14px;
+    }
+
+    .liquor-page .liquor-footer-shop-link {
+        font-size: 13px;
+    }
+
+    .liquor-page .liquor-footer-contact {
+        justify-content: flex-start;
+        gap: 9px;
+        padding: 16px 0;
+    }
+
+    .liquor-page .liquor-footer-contact a {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    .liquor-page .liquor-footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 17px;
+    }
+
+    .liquor-page .liquor-footer-bottom span,
+    .liquor-page .liquor-footer-bottom a {
+        font-size: 12px;
+    }
+
+}
+
+
+
+/* =====================================
+   BAHARI LIQUOR STORE - OUR TEAM
+===================================== */
+
+.liquor-team-section {
+    position: relative;
+    margin: 25px 18px 0;
+    padding: 50px 25px 55px;
+    background: #e7f2eb;
+    border: 1px solid #d5e8dc;
+    border-radius: 35px;
+    overflow: hidden;
+}
+
+.liquor-team-container {
+    width: 100%;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.liquor-team-heading {
+    max-width: 680px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.liquor-team-label {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #24764e;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.liquor-team-heading h2 {
+    margin: 0 0 12px;
+    color: #173d2c;
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 800;
+}
+
+.liquor-team-heading h2 span {
+    color: #278052;
+}
+
+.liquor-team-heading p {
+    max-width: 570px;
+    margin: 0 auto;
+    color: #65756b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.liquor-team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.liquor-team-card {
+    padding: 28px 18px 25px;
+    background: #ffffff;
+    border: 1px solid #e4eee7;
+    border-radius: 22px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.liquor-team-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(20, 70, 43, 0.10);
+}
+
+.liquor-team-photo {
+    width: 155px;
+    height: 155px;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 5px solid #e7f2eb;
+    background: #edf3ef;
+}
+
+.liquor-team-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.liquor-team-info h3 {
+    margin: 0 0 8px;
+    color: #173d2c;
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.liquor-team-info span {
+    display: block;
+    color: #68796e;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* TABLET */
+@media (max-width: 800px) {
+    .liquor-team-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 620px;
+    }
+
+    .liquor-team-card:last-child {
+        grid-column: 1 / -1;
+        width: calc((100% - 25px) / 2);
+        justify-self: center;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 550px) {
+    .liquor-team-section {
+        margin: 18px 10px 0;
+        padding: 38px 13px 42px;
+        border-radius: 26px;
+    }
+
+    .liquor-team-heading {
+        margin-bottom: 30px;
+    }
+
+    .liquor-team-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+        max-width: 340px;
+    }
+
+    .liquor-team-card,
+    .liquor-team-card:last-child {
+        width: 100%;
+        grid-column: auto;
+        padding: 24px 15px;
+    }
+
+    .liquor-team-photo {
+        width: 125px;
+        height: 125px;
+        margin-bottom: 15px;
+    }
+}
+

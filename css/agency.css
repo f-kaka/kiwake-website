@@ -1,0 +1,1878 @@
+
+/* =========================================
+   KIWAKE INVESTMENT - AGENCY SERVICES PAGE
+   ========================================= */
+
+.agency-page {
+    --agency-primary: #123c32;
+    --agency-primary-dark: #0b2922;
+    --agency-accent: #d9a441;
+    --agency-text: #25332e;
+    --agency-muted: #718078;
+    --agency-light: #f5f8f6;
+    --agency-white: #ffffff;
+
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--agency-text);
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+.agency-page *,
+.agency-page *::before,
+.agency-page *::after {
+    box-sizing: border-box;
+}
+
+.agency-page img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+}
+
+.agency-page a {
+    text-decoration: none;
+}
+
+.agency-container {
+    width: min(1180px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+.agency-header {
+    position: relative;
+    z-index: 100;
+    background: #ffffff;
+    border-bottom: 1px solid #edf0ed;
+}
+
+.agency-header-inner {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.agency-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--agency-primary);
+    flex-shrink: 0;
+}
+
+.agency-brand-mark {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--agency-primary);
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.agency-brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.15;
+}
+
+.agency-brand-text strong {
+    font-size: 17px;
+    letter-spacing: 1.3px;
+}
+
+.agency-brand-text small {
+    margin-top: 4px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--agency-muted);
+}
+
+.agency-navigation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.agency-navigation a {
+    color: #34443c;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.agency-navigation a:hover {
+    color: var(--agency-accent);
+}
+
+.agency-navigation .agency-nav-cta {
+    padding: 12px 19px;
+    border-radius: 7px;
+    background: var(--agency-primary);
+    color: #ffffff;
+}
+
+.agency-navigation .agency-nav-cta:hover {
+    background: var(--agency-primary-dark);
+}
+
+.agency-menu-toggle {
+    display: none;
+    width: 43px;
+    height: 43px;
+    padding: 10px;
+    border: 1px solid #e3e9e5;
+    border-radius: 8px;
+    background: #ffffff;
+    cursor: pointer;
+}
+
+.agency-menu-toggle span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    margin: 4px auto;
+    background: var(--agency-primary);
+}
+
+
+/* =========================================
+   HERO
+   ========================================= */
+
+.agency-hero {
+    padding: 78px 0 84px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 90% 15%, #eaf2ed 0, transparent 30%),
+        #f7f9f7;
+}
+
+.agency-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.95fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.agency-eyebrow,
+.agency-section-label {
+    display: inline-block;
+    color: #a47a28;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.agency-hero-content h1 {
+    max-width: 600px;
+    margin: 20px 0;
+    color: var(--agency-primary-dark);
+    font-size: clamp(38px, 5vw, 61px);
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+.agency-hero-content h1 span {
+    display: block;
+    color: #b58632;
+}
+
+.agency-hero-content > p {
+    max-width: 510px;
+    margin: 0;
+    color: #68766e;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.agency-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 30px;
+}
+
+.agency-btn {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 0 21px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.agency-btn-primary {
+    background: var(--agency-primary);
+    color: #ffffff;
+}
+
+.agency-btn-primary:hover {
+    background: var(--agency-primary-dark);
+    transform: translateY(-2px);
+}
+
+.agency-btn-outline {
+    border: 1px solid #cbd6ce;
+    color: var(--agency-primary);
+    background: #ffffff;
+}
+
+.agency-btn-outline:hover {
+    border-color: var(--agency-primary);
+}
+
+.agency-hero-note {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 27px;
+    color: #66756c;
+    font-size: 12px;
+}
+
+.agency-note-icon {
+    width: 21px;
+    height: 21px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e3eee6;
+    color: var(--agency-primary);
+    font-weight: 800;
+}
+
+.agency-hero-image {
+    position: relative;
+    min-height: 390px;
+}
+
+.agency-hero-image img {
+    height: 390px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 20px 50px rgba(15, 47, 36, 0.13);
+}
+
+.agency-image-label {
+    position: absolute;
+    left: -25px;
+    bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding: 17px 22px;
+    border-radius: 9px;
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.10);
+}
+
+.agency-image-label strong {
+    color: var(--agency-primary);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.agency-image-label span {
+    color: var(--agency-muted);
+    font-size: 11px;
+}
+
+
+/* =========================================
+   INTRODUCTION
+   ========================================= */
+
+.agency-intro {
+    padding: 55px 0;
+    border-bottom: 1px solid #edf0ed;
+}
+
+.agency-intro-inner {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.agency-intro h2 {
+    max-width: 530px;
+    margin: 9px 0 0;
+    color: var(--agency-primary);
+    font-size: 29px;
+    line-height: 1.3;
+}
+
+.agency-intro p {
+    margin: 0;
+    color: var(--agency-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* =========================================
+   SERVICES
+   ========================================= */
+
+.agency-services {
+    padding: 85px 0 95px;
+    background: #ffffff;
+}
+
+.agency-section-heading {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.agency-section-heading h2 {
+    margin: 10px 0;
+    color: var(--agency-primary);
+    font-size: 36px;
+    line-height: 1.2;
+}
+
+.agency-section-heading > p {
+    margin: 0;
+    color: var(--agency-muted);
+    font-size: 14px;
+}
+
+.agency-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.agency-service-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #e9eeea;
+    border-radius: 11px;
+    background: #ffffff;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.agency-service-card:hover {
+    transform: translateY(-6px);
+    border-color: #d5e1d8;
+    box-shadow: 0 17px 38px rgba(17, 56, 42, 0.09);
+}
+
+.agency-service-image {
+    position: relative;
+    height: 205px;
+    overflow: hidden;
+    background: #e8eee9;
+}
+
+.agency-service-image img {
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.agency-service-card:hover .agency-service-image img {
+    transform: scale(1.05);
+}
+
+.agency-service-number {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 7px;
+    background: rgba(18, 60, 50, 0.88);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.agency-service-content {
+    padding: 23px 22px 25px;
+}
+
+.agency-service-category {
+    display: block;
+    margin-bottom: 9px;
+    color: #a47a28;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.agency-service-content h3 {
+    margin: 0 0 11px;
+    color: var(--agency-primary);
+    font-size: 19px;
+    line-height: 1.35;
+}
+
+.agency-service-content p {
+    min-height: 75px;
+    margin: 0;
+    color: #748078;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.agency-service-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 19px;
+    color: var(--agency-primary);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.agency-service-link span {
+    font-size: 17px;
+    transition: transform 0.2s ease;
+}
+
+.agency-service-link:hover span {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   BENEFITS
+   ========================================= */
+
+.agency-benefits {
+    padding: 85px 0;
+    background: #f5f8f6;
+}
+
+.agency-benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 75px;
+}
+
+.agency-benefits-content h2 {
+    max-width: 520px;
+    margin: 12px 0 14px;
+    color: var(--agency-primary);
+    font-size: 35px;
+    line-height: 1.25;
+}
+
+.agency-benefits-content > p {
+    max-width: 500px;
+    margin: 0;
+    color: var(--agency-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.agency-benefit-list {
+    display: grid;
+    gap: 22px;
+    margin-top: 32px;
+}
+
+.agency-benefit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.agency-benefit-icon {
+    width: 29px;
+    height: 29px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #e0ebe3;
+    color: var(--agency-primary);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.agency-benefit-item h3 {
+    margin: 0 0 4px;
+    color: var(--agency-primary);
+    font-size: 14px;
+}
+
+.agency-benefit-item p {
+    margin: 0;
+    color: var(--agency-muted);
+    font-size: 12px;
+}
+
+.agency-benefits-image {
+    height: 420px;
+    overflow: hidden;
+    border-radius: 13px;
+}
+
+.agency-benefits-image img {
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   CONTACT CTA
+   ========================================= */
+
+.agency-contact {
+    padding: 65px 0;
+    background: var(--agency-primary);
+}
+
+.agency-contact-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.agency-contact .agency-section-label {
+    color: #e4bd70;
+}
+
+.agency-contact h2 {
+    max-width: 650px;
+    margin: 10px 0;
+    color: #ffffff;
+    font-size: 31px;
+    line-height: 1.3;
+}
+
+.agency-contact p {
+    max-width: 620px;
+    margin: 0;
+    color: #d0ddd5;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.agency-btn-light {
+    flex-shrink: 0;
+    background: #ffffff;
+    color: var(--agency-primary);
+}
+
+.agency-btn-light:hover {
+    background: #f0f3ef;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+.agency-footer {
+    background: #09251e;
+}
+
+.agency-footer-inner {
+    min-height: 115px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.agency-footer-brand {
+    color: #ffffff;
+}
+
+.agency-footer-brand .agency-brand-text small {
+    color: #b9c9bf;
+}
+
+.agency-footer-brand .agency-brand-mark {
+    background: #d3a044;
+    color: #102d24;
+}
+
+.agency-footer-inner > p {
+    margin: 0;
+    color: #c1d0c7;
+    font-size: 12px;
+}
+
+.agency-back-home {
+    color: #e2b75f;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.agency-back-home:hover {
+    color: #ffffff;
+}
+
+.agency-footer-bottom {
+    padding: 17px 24px;
+    border-top: 1px solid rgba(255, 255, 255, 0.10);
+    text-align: center;
+}
+
+.agency-footer-bottom p {
+    margin: 0;
+    color: #aabbb0;
+    font-size: 11px;
+}
+
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 950px) {
+
+    .agency-hero-grid {
+        gap: 40px;
+    }
+
+    .agency-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .agency-benefits-grid {
+        gap: 40px;
+    }
+
+    .agency-navigation {
+        gap: 20px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 700px) {
+
+    .agency-container {
+        width: min(100% - 32px, 560px);
+    }
+
+    .agency-header-inner {
+        min-height: 70px;
+    }
+
+    .agency-menu-toggle {
+        display: block;
+    }
+
+    .agency-navigation {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 16px 18px;
+        border-top: 1px solid #edf0ed;
+        background: #ffffff;
+        box-shadow: 0 12px 20px rgba(0, 0, 0, 0.07);
+    }
+
+    .agency-navigation.is-open {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .agency-navigation a {
+        padding: 13px 8px;
+    }
+
+    .agency-navigation .agency-nav-cta {
+        margin-top: 7px;
+        text-align: center;
+    }
+
+    .agency-hero {
+        padding: 55px 0 60px;
+    }
+
+    .agency-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .agency-hero-content h1 {
+        font-size: clamp(37px, 10vw, 48px);
+        letter-spacing: -1.5px;
+    }
+
+    .agency-hero-content > p {
+        font-size: 13px;
+    }
+
+    .agency-hero-image {
+        min-height: 280px;
+        margin-left: 12px;
+    }
+
+    .agency-hero-image img {
+        height: 280px;
+    }
+
+    .agency-image-label {
+        left: -12px;
+        bottom: 15px;
+        padding: 13px 16px;
+    }
+
+    .agency-intro {
+        padding: 42px 0;
+    }
+
+    .agency-intro-inner {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .agency-intro h2 {
+        font-size: 25px;
+    }
+
+    .agency-intro p {
+        font-size: 13px;
+    }
+
+    .agency-services {
+        padding: 60px 0 65px;
+    }
+
+    .agency-section-heading {
+        margin-bottom: 30px;
+    }
+
+    .agency-section-heading h2 {
+        font-size: 29px;
+    }
+
+    .agency-section-heading > p {
+        font-size: 12px;
+    }
+
+    .agency-services-grid {
+        grid-template-columns: 1fr;
+        gap: 19px;
+    }
+
+    .agency-service-image {
+        height: 215px;
+    }
+
+    .agency-service-content {
+        padding: 20px;
+    }
+
+    .agency-service-content p {
+        min-height: auto;
+    }
+
+    .agency-benefits {
+        padding: 60px 0;
+    }
+
+    .agency-benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .agency-benefits-content h2 {
+        font-size: 29px;
+    }
+
+    .agency-benefits-image {
+        height: 290px;
+    }
+
+    .agency-contact {
+        padding: 50px 0;
+    }
+
+    .agency-contact-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 23px;
+    }
+
+    .agency-contact h2 {
+        font-size: 26px;
+    }
+
+    .agency-contact p {
+        font-size: 12px;
+    }
+
+    .agency-footer-inner {
+        min-height: auto;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 17px;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+   ========================================= */
+
+@media (max-width: 380px) {
+
+    .agency-container {
+        width: calc(100% - 26px);
+    }
+
+    .agency-hero-content h1 {
+        font-size: 35px;
+    }
+
+    .agency-hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .agency-btn {
+        width: 100%;
+    }
+
+    .agency-service-image {
+        height: 190px;
+    }
+
+}
+
+
+/* =========================================
+   AGENCY HERO - FULL BACKGROUND DESIGN
+========================================= */
+
+.agency-hero {
+    position: relative;
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    padding: 90px 0;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 24, 20, 0.94) 0%,
+            rgba(5, 24, 20, 0.82) 48%,
+            rgba(5, 24, 20, 0.38) 100%
+        ),
+        url("https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1800&q=90");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.agency-hero-grid {
+    display: block;
+    width: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.agency-hero-content {
+    max-width: 760px;
+    color: #ffffff;
+}
+
+.agency-hero-label {
+    display: inline-block;
+    margin-bottom: 24px;
+    padding: 10px 17px;
+
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50px;
+
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.agency-hero-content h1 {
+    max-width: 750px;
+    margin: 0 0 24px;
+
+    color: #ffffff;
+    font-size: clamp(38px, 5.2vw, 66px);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -1.8px;
+}
+
+.agency-hero-content h1 span {
+    display: block;
+    color: #f4c542;
+}
+
+.agency-hero-content > p {
+    max-width: 650px;
+    margin: 0 0 30px;
+
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+.agency-hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.agency-hero-note {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.agency-hero-note span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 23px;
+    height: 23px;
+    flex-shrink: 0;
+
+    color: #102d24;
+    background: #f4c542;
+    border-radius: 50%;
+
+    font-size: 14px;
+    font-weight: 900;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 700px) {
+
+    .agency-hero {
+        min-height: 570px;
+        padding: 75px 0;
+        background-position: 60% center;
+
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(5, 24, 20, 0.94) 0%,
+                rgba(5, 24, 20, 0.83) 100%
+            ),
+            url("https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85");
+    }
+
+    .agency-hero-content {
+        max-width: 100%;
+    }
+
+    .agency-hero-label {
+        margin-bottom: 20px;
+        font-size: 11px;
+    }
+
+    .agency-hero-content h1 {
+        font-size: clamp(36px, 9vw, 48px);
+        line-height: 1.15;
+        letter-spacing: -1px;
+    }
+
+    .agency-hero-content > p {
+        font-size: 15px;
+        line-height: 1.75;
+    }
+
+    .agency-hero-actions {
+        align-items: stretch;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .agency-hero-actions a {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .agency-hero-note {
+        align-items: flex-start;
+        font-size: 14px;
+    }
+}
+
+/* =========================================
+   SERVICES INTRO SECTION
+========================================= */
+/* =========================================
+   SERVICES INTRO - ANGLED TOP EDGES
+========================================= */
+
+.agency-services-intro {
+    position: relative;
+    z-index: 3;
+    margin-top: -1px;
+    padding: 75px 0 42px;
+    background: #f7f9f8;
+    text-align: center;
+
+    clip-path: polygon(
+        0 45px,
+        50% 0,
+        100% 45px,
+        100% 100%,
+        0 100%
+    );
+}
+
+.agency-services-intro-content {
+    position: relative;
+    max-width: 790px;
+    margin: 0 auto;
+}
+
+.agency-section-label {
+    display: inline-block;
+    margin-bottom: 14px;
+    color: #16845f;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.agency-services-intro h2 {
+    margin: 0 auto 16px;
+    color: #102d24;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.agency-services-intro h2 span {
+    color: #16845f;
+}
+
+.agency-services-intro p {
+    max-width: 730px;
+    margin: 0 auto;
+    color: #64716b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    .agency-services-intro {
+        padding: 60px 0 30px;
+
+        clip-path: polygon(
+            0 25px,
+            50% 0,
+            100% 25px,
+            100% 100%,
+            0 100%
+        );
+    }
+
+    .agency-services-intro h2 {
+        font-size: 29px;
+        line-height: 1.25;
+    }
+
+    .agency-services-intro p {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+}
+
+/* =========================================
+   AGENCY SERVICES SECTION
+========================================= */
+
+.agency-services-section {
+    position: relative;
+    padding: 65px 0 85px;
+    background: #f7f9f8;
+}
+
+.agency-services-heading {
+    max-width: 760px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.agency-services-heading .agency-section-label {
+    display: inline-block;
+    margin-bottom: 13px;
+    color: #16845f;
+    font-size: 12px;
+    font-weight: 850;
+    letter-spacing: 2px;
+}
+
+.agency-services-heading h2 {
+    margin: 0 0 15px;
+    color: #102d24;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 850;
+    line-height: 1.2;
+    letter-spacing: -1.2px;
+}
+
+.agency-services-heading h2 span {
+    display: block;
+    margin-top: 5px;
+    color: #16845f;
+}
+
+.agency-services-heading p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #52635b;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.8;
+}
+
+/* SERVICES GRID */
+
+.agency-services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 27px;
+    align-items: stretch;
+}
+
+/* SERVICE CARD */
+
+.agency-service-card {
+    min-width: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+    background: #ffffff;
+    border: 1px solid #e7eeea;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 22px rgba(16, 45, 36, 0.055);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.agency-service-card:hover {
+    transform: translateY(-7px);
+    border-color: #c5e2d4;
+    box-shadow: 0 15px 35px rgba(16, 45, 36, 0.12);
+}
+
+/* IMAGE */
+
+.agency-service-image {
+    position: relative;
+    width: 100%;
+    height: 225px;
+    overflow: hidden;
+    background: #e6eee9;
+}
+
+.agency-service-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.55s ease;
+}
+
+.agency-service-card:hover .agency-service-image img {
+    transform: scale(1.045);
+}
+
+/* IMAGE NUMBER */
+
+.agency-service-number {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+
+    color: #ffffff;
+    background: #16845f;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    border-radius: 50%;
+
+    font-size: 13px;
+    font-weight: 850;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+/* CARD CONTENT */
+
+.agency-service-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 25px 23px 24px;
+}
+
+.agency-service-category {
+    display: block;
+    margin-bottom: 11px;
+
+    color: #16845f;
+    font-size: 11px;
+    font-weight: 850;
+    letter-spacing: 1.25px;
+    line-height: 1.5;
+}
+
+.agency-service-content h3 {
+    margin: 0 0 13px;
+
+    color: #102d24;
+    font-size: 21px;
+    font-weight: 850;
+    line-height: 1.35;
+    letter-spacing: -0.35px;
+}
+
+.agency-service-content p {
+    margin: 0 0 22px;
+
+    color: #52635b;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.85;
+}
+
+/* CARD LINK */
+
+.agency-service-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    width: fit-content;
+    margin-top: auto;
+    padding-top: 14px;
+
+    color: #137b57;
+    border-top: 1px solid #e9efeb;
+
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: color 0.25s ease, gap 0.25s ease;
+}
+
+.agency-service-link span {
+    font-size: 19px;
+    line-height: 1;
+    transition: transform 0.25s ease;
+}
+
+.agency-service-link:hover {
+    color: #0b5139;
+    gap: 13px;
+}
+
+.agency-service-link:hover span {
+    transform: translateX(3px);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+    .agency-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .agency-service-image {
+        height: 220px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+    .agency-services-section {
+        padding: 42px 0 55px;
+    }
+
+    .agency-services-heading {
+        margin-bottom: 28px;
+        padding: 0 5px;
+    }
+
+    .agency-services-heading h2 {
+        font-size: 29px;
+        line-height: 1.25;
+    }
+
+    .agency-services-heading p {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .agency-services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .agency-service-card {
+        border-radius: 13px;
+    }
+
+    .agency-service-image {
+        height: 230px;
+    }
+
+    .agency-service-content {
+        padding: 22px 20px 21px;
+    }
+
+    .agency-service-content h3 {
+        font-size: 20px;
+    }
+
+    .agency-service-content p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+}
+
+/* =========================================
+   AGENCY BENEFITS SECTION
+========================================= */
+
+.agency-benefits-section {
+    position: relative;
+    padding: 35px 0 45px;
+    background: #f7f9f8;
+}
+
+.agency-benefits-box {
+    position: relative;
+    overflow: hidden;
+    padding: 55px 45px 48px;
+
+    background:
+        radial-gradient(
+            circle at 95% 5%,
+            rgba(255, 255, 255, 0.10),
+            transparent 30%
+        ),
+        linear-gradient(135deg, #103c2e, #0b2921);
+
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(16, 45, 36, 0.12);
+}
+
+/* HEADING */
+
+.agency-benefits-heading {
+    max-width: 720px;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.agency-benefits-label {
+    display: inline-block;
+    margin-bottom: 14px;
+
+    color: #f4c542;
+    font-size: 12px;
+    font-weight: 850;
+    letter-spacing: 2px;
+}
+
+.agency-benefits-heading h2 {
+    margin: 0 0 15px;
+
+    color: #ffffff;
+    font-size: clamp(29px, 4vw, 42px);
+    font-weight: 850;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.agency-benefits-heading h2 span {
+    color: #f4c542;
+}
+
+.agency-benefits-heading p {
+    max-width: 640px;
+    margin: 0 auto;
+
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.8;
+}
+
+/* BENEFITS GRID */
+
+.agency-benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* BENEFIT CARD */
+
+.agency-benefit-card {
+    min-width: 0;
+    padding: 27px 21px 25px;
+
+    background: rgba(255, 255, 255, 0.075);
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 17px;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.agency-benefit-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.12);
+    border-color: rgba(244, 197, 66, 0.5);
+}
+
+/* CHECK ICON */
+
+.agency-benefit-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 39px;
+    height: 39px;
+    margin-bottom: 20px;
+
+    color: #12372b;
+    background: #f4c542;
+    border-radius: 12px;
+
+    font-size: 20px;
+    font-weight: 900;
+}
+
+/* BENEFIT TEXT */
+
+.agency-benefit-card h3 {
+    margin: 0 0 12px;
+
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.agency-benefit-card p {
+    margin: 0;
+
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.8;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+    .agency-benefits-box {
+        padding: 45px 30px 35px;
+    }
+
+    .agency-benefits-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+    .agency-benefits-section {
+        padding: 22px 0 30px;
+    }
+
+    .agency-benefits-box {
+        padding: 37px 18px 22px;
+        border-radius: 19px;
+    }
+
+    .agency-benefits-heading {
+        margin-bottom: 25px;
+    }
+
+    .agency-benefits-heading h2 {
+        font-size: 28px;
+        line-height: 1.25;
+    }
+
+    .agency-benefits-heading p {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .agency-benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .agency-benefit-card {
+        padding: 21px 18px;
+        border-radius: 14px;
+    }
+
+    .agency-benefit-icon {
+        width: 35px;
+        height: 35px;
+        margin-bottom: 14px;
+        border-radius: 10px;
+        font-size: 18px;
+    }
+
+    .agency-benefit-card h3 {
+        font-size: 16px;
+        margin-bottom: 8px;
+    }
+
+    .agency-benefit-card p {
+        font-size: 13px;
+        line-height: 1.75;
+    }
+}
+
+/* =========================================
+   AGENCY TELLERS SECTION
+========================================= */
+
+.agency-tellers-section {
+    padding: 55px 0 70px;
+    background: #f7f9f8;
+    scroll-margin-top: 30px;
+}
+
+.agency-tellers-heading {
+    max-width: 720px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.agency-tellers-heading .agency-section-label {
+    display: inline-block;
+    margin-bottom: 13px;
+    color: #16845f;
+    font-size: 12px;
+    font-weight: 850;
+    letter-spacing: 1.8px;
+}
+
+.agency-tellers-heading h2 {
+    margin: 0 0 14px;
+    color: #102d24;
+    font-size: clamp(29px, 4vw, 41px);
+    font-weight: 850;
+    line-height: 1.2;
+}
+
+.agency-tellers-heading h2 span {
+    color: #16845f;
+}
+
+.agency-tellers-heading p {
+    max-width: 620px;
+    margin: 0 auto;
+    color: #58675f;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* GRID */
+
+.agency-tellers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+/* CARD */
+
+.agency-teller-card {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+
+    background: #ffffff;
+    border: 1px solid #e5ede8;
+    border-radius: 17px;
+    box-shadow: 0 6px 22px rgba(16, 45, 36, 0.055);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.agency-teller-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 13px 30px rgba(16, 45, 36, 0.11);
+}
+
+/* TELLER HEADER */
+
+.agency-teller-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 19px;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.agency-teller-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 51px;
+    height: 51px;
+
+    color: #ffffff;
+    background: linear-gradient(135deg, #16845f, #0d513b);
+    border-radius: 15px;
+
+    font-size: 15px;
+    font-weight: 850;
+}
+
+.agency-teller-role {
+    display: block;
+    margin-bottom: 5px;
+    color: #16845f;
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 1px;
+}
+
+.agency-teller-top h3 {
+    margin: 0;
+    color: #102d24;
+    font-size: 18px;
+    font-weight: 850;
+}
+
+/* SERVICES */
+
+.agency-teller-services {
+    padding: 20px 0;
+    flex: 1;
+}
+
+.agency-teller-services h4 {
+    margin: 0 0 13px;
+    color: #243c31;
+    font-size: 14px;
+    font-weight: 850;
+}
+
+.agency-teller-services ul {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.agency-teller-services li {
+    position: relative;
+    padding-left: 22px;
+    color: #58675f;
+    font-size: 13px;
+    font-weight: 550;
+    line-height: 1.6;
+}
+
+.agency-teller-services li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+
+    color: #16845f;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+/* CONTACT */
+
+.agency-teller-contact {
+    padding-top: 16px;
+    border-top: 1px solid #edf1ee;
+}
+
+.agency-teller-contact p {
+    margin: 0 0 15px;
+    color: #52635b;
+    font-size: 13px;
+}
+
+.agency-teller-contact p strong {
+    color: #102d24;
+}
+
+/* ACTION BUTTONS */
+
+.agency-teller-actions {
+    display: flex;
+    gap: 9px;
+}
+
+.agency-teller-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    flex: 1;
+    min-height: 42px;
+    padding: 10px 12px;
+
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.agency-teller-call {
+    color: #ffffff;
+    background: #16845f;
+}
+
+.agency-teller-call:hover {
+    background: #0d6044;
+}
+
+.agency-teller-whatsapp {
+    color: #137b57;
+    background: #e9f5ee;
+    border: 1px solid #cde6d7;
+}
+
+.agency-teller-whatsapp:hover {
+    background: #d9eee1;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .agency-tellers-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .agency-tellers-section {
+        padding: 38px 0 48px;
+    }
+
+    .agency-tellers-heading {
+        margin-bottom: 25px;
+    }
+
+    .agency-tellers-heading h2 {
+        font-size: 28px;
+    }
+
+    .agency-tellers-heading p {
+        font-size: 14px;
+    }
+
+    .agency-tellers-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .agency-teller-card {
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    .agency-teller-top h3 {
+        font-size: 17px;
+    }
+}
